@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "poolSize": 4,
+  "initialSpawnX": 500,
+  "recycleX": -500,
+  "groupHalfWidth": 72,
+  "gapCenterRange": [
+    -205,
+    205
+  ],
+  "randomSeed": 1312902990,
+  "stages": {
+    "familiar": {
+      "scoreRange": [
+        0,
+        9
+      ],
+      "scrollSpeed": 260,
+      "gapHeight": 430,
+      "groupSpacing": 620,
+      "maxCenterStep": 175,
+      "dynamicWeight": 0.2
+    },
+    "challenge": {
+      "scoreRange": [
+        10,
+        24
+      ],
+      "scrollSpeed": 300,
+      "gapHeight": 400,
+      "groupSpacing": 600,
+      "maxCenterStep": 155,
+      "dynamicWeight": 0.55
+    },
+    "tense": {
+      "scoreRange": [
+        25,
+        49
+      ],
+      "scrollSpeed": 340,
+      "gapHeight": 360,
+      "groupSpacing": 580,
+      "maxCenterStep": 135,
+      "dynamicWeight": 0.75
+    },
+    "peak": {
+      "scoreRange": [
+        50,
+        null
+      ],
+      "scrollSpeed": 380,
+      "gapHeight": 340,
+      "groupSpacing": 560,
+      "maxCenterStep": 120,
+      "dynamicWeight": 0.9
+    }
+  }
+}

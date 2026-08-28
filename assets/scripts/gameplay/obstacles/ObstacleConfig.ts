@@ -1,0 +1,20 @@
+export const OBSTACLE_CONFIG = Object.freeze({
+    schemaVersion: 1,
+    worldBottom: -667,
+    worldTop: 667,
+    playerX: -112.5,
+    playerRadius: 54,
+    groupHalfWidth: 72,
+    poolSize: 4,
+    initialSpawnX: 500,
+    recycleX: -500,
+    minimumGapCenterY: -205,
+    maximumGapCenterY: 205,
+    randomSeed: 0x4e414f4e,
+    stages: Object.freeze({
+        familiar: Object.freeze({ minScore: 0, scrollSpeed: 260, gapHeight: 430, groupSpacing: 620, maxCenterStep: 175, dynamicWeight: 0.2 }),
+        challenge: Object.freeze({ minScore: 10, scrollSpeed: 300, gapHeight: 400, groupSpacing: 600, maxCenterStep: 155, dynamicWeight: 0.55 }),
+        tense: Object.freeze({ minScore: 25, scrollSpeed: 340, gapHeight: 360, groupSpacing: 580, maxCenterStep: 135, dynamicWeight: 0.75 }),
+        peak: Object.freeze({ minScore: 50, scrollSpeed: 380, gapHeight: 340, groupSpacing: 560, maxCenterStep: 120, dynamicWeight: 0.9 }),
+    }),
+});

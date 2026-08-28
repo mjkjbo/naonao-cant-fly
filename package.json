@@ -1,0 +1,11 @@
+{
+  "name": "naonao-cant-fly",
+  "displayName": "闹闹不会飞",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Naonao Can't Fly - WeChat mini game built with Cocos Creator 3.8.8",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "02557ed4-4a24-45cb-bb00-f5af6cd91b80"
+}

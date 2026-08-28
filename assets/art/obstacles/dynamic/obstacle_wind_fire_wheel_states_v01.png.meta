@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "be660ede-3dd0-4333-91b7-6977bf0e257a",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "be660ede-3dd0-4333-91b7-6977bf0e257a@6c48a",
+      "displayName": "obstacle_wind_fire_wheel_states_v01",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "be660ede-3dd0-4333-91b7-6977bf0e257a",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "be660ede-3dd0-4333-91b7-6977bf0e257a@f9941",
+      "displayName": "obstacle_wind_fire_wheel_states_v01",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -0.5,
+        "offsetY": 19.5,
+        "trimX": 29,
+        "trimY": 25,
+        "width": 2113,
+        "height": 635,
+        "rawWidth": 2172,
+        "rawHeight": 724,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -1056.5,
+            -317.5,
+            0,
+            1056.5,
+            -317.5,
+            0,
+            -1056.5,
+            317.5,
+            0,
+            1056.5,
+            317.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            29,
+            699,
+            2142,
+            699,
+            29,
+            64,
+            2142,
+            64
+          ],
+          "nuv": [
+            0.013351749539594844,
+            0.08839779005524862,
+            0.9861878453038674,
+            0.08839779005524862,
+            0.013351749539594844,
+            0.9654696132596685,
+            0.9861878453038674,
+            0.9654696132596685
+          ],
+          "minPos": [
+            -1056.5,
+            -317.5,
+            0
+          ],
+          "maxPos": [
+            1056.5,
+            317.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "be660ede-3dd0-4333-91b7-6977bf0e257a@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "be660ede-3dd0-4333-91b7-6977bf0e257a@6c48a"
+  }
+}

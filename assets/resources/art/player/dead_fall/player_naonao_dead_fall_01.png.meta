@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "a1a80aba-6712-466f-97bd-93de5dda723a",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "a1a80aba-6712-466f-97bd-93de5dda723a@6c48a",
+      "displayName": "player_naonao_dead_fall_01",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "a1a80aba-6712-466f-97bd-93de5dda723a",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "a1a80aba-6712-466f-97bd-93de5dda723a@f9941",
+      "displayName": "player_naonao_dead_fall_01",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -0.5,
+        "offsetY": 0,
+        "trimX": 131,
+        "trimY": 70,
+        "width": 249,
+        "height": 244,
+        "rawWidth": 512,
+        "rawHeight": 384,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -124.5,
+            -122,
+            0,
+            124.5,
+            -122,
+            0,
+            -124.5,
+            122,
+            0,
+            124.5,
+            122,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            131,
+            314,
+            380,
+            314,
+            131,
+            70,
+            380,
+            70
+          ],
+          "nuv": [
+            0.255859375,
+            0.18229166666666666,
+            0.7421875,
+            0.18229166666666666,
+            0.255859375,
+            0.8177083333333334,
+            0.7421875,
+            0.8177083333333334
+          ],
+          "minPos": [
+            -124.5,
+            -122,
+            0
+          ],
+          "maxPos": [
+            124.5,
+            122,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "a1a80aba-6712-466f-97bd-93de5dda723a@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "a1a80aba-6712-466f-97bd-93de5dda723a@6c48a"
+  }
+}
